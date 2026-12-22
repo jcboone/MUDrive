@@ -1,5 +1,7 @@
 ### Overview 
 
+<img width="786" height="561" alt="all_envs" src="https://github.com/user-attachments/assets/39d7f47a-85ef-4136-a0e6-904fbf0776ac" />
+
 MUDrive is a synthetic multimodal dataset designed to support research on autonomous navigation and perception in unstructured, off-road environments. Generated using a Unity3D simulation framework, the dataset contains driving sequences from seven procedurally generated environments: Dense Muddy Forest, Desert, Lakes, Normal Forest, Savanna, Taiga, and Wetlands.
 
 Each sequence includes simulated sensor data collected from a ground vehicle equipped with five RGB cameras, LiDAR, a global navigation satellite system (GNSS) sensor, and an inertial measurement unit (IMU). The camera views include front, back, left, right, and overhead perspectives. The dataset also includes sequence metadata and timestamp information to support multimodal analysis.
